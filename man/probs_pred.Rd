@@ -7,7 +7,7 @@
 }
 
 \arguments{
-  \item{sMS}{object of class \code{sMS} returned from function \code{\link{sMSROC}}.
+  \item{sMS}{object of class \code{sMS} returned from function \code{sMSROC}.
 }
   \item{var}{parameter indicating whether 95\% pointwise confidence intervals for the predictive model will be plotted (value \bold{"T"}) or not (value \bold{"F"}). The default value is "F".
 }
@@ -23,7 +23,7 @@
 The variance of the probability estimates, obtained by the predictive model, is computed via bootstrap with \code{nboots} samples.
 }
 \value{A list with these components:
-\item{plot }{object of class \code{\link{ggplot}} (graphical output).}
+\item{plot }{object of class \code{ggplot} (graphical output).}
 \item{thres }{ordered biomarker values (x-axis coordinates).}
 \item{probs }{predicted probabilities (y-axis coordinates).}
 \item{sd.probs }{estimates of the standard deviation of the predicted probabilities.}

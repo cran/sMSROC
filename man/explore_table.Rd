@@ -22,7 +22,7 @@
 
 \value{The ouput is a list with two components:
 \item{summary}{ matrix whose columns are the statistics described above and the rows show the corresponding results for each sample.}
-\item{table}{object of class \code{\link{flextable}} that represent the matrix in \code{summary} in a customizable table.}
+\item{table}{object of class \code{flextable} that represent the matrix in \code{summary} in a customizable table.}
 
 }
 

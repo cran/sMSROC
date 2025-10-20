@@ -35,10 +35,10 @@ Plots, in prognosis scenarios, the areas under the ROC curves computed by the sM
 }
 }
 \details{
-This function calls the {\code{\link{sMSROC}}} function at each of the times indicated in the vector \code{time}, and the AUC is computed according to the parameters indicated.
+This function calls the {\code{sMSROC}} function at each of the times indicated in the vector \code{time}, and the AUC is computed according to the parameters indicated.
 }
 \value{A list with the following components:
-\item{evol.auc}{object of class \code{\link{ggplot}}. A graphic line plotting the AUCs at the considered times.}
+\item{evol.auc}{object of class \code{ggplot}. A graphic line plotting the AUCs at the considered times.}
 \item{time}{vector with the ordered values of the \code{time} entered as parameter.}
 \item{auc}{vector with the values of the AUCs computed at the times indicated at the \code{time} parameter.}
 }
