@@ -1,5 +1,5 @@
-d64c3f6a8fbf19f2d83c1c2788da9caf *DESCRIPTION
-032b92e0eb2dfd392d6d18e7e8576416 *NAMESPACE
+5c9cb69c876ba4ca6db5928e2cba2caa *DESCRIPTION
+fc345cdc4427f72afd61e4fed071f0d8 *NAMESPACE
 138418be1d6cc88ce76747399b6cc50e *R/CheckFunctions.R
 79e538775eb0aeeca5a33f64472e976a *R/ComputeCIAuc.R
 2f620ec01218e33b1f8f81dc5594eac8 *R/ComputeROC.R
@@ -8,7 +8,7 @@ d64c3f6a8fbf19f2d83c1c2788da9caf *DESCRIPTION
 4648f6ef6159e72307b0df96f90cbb31 *R/Summary.R
 d41d8cd98f00b204e9800998ecf8427e *R/diabet.R
 7aa98f5e0b980c7c7b3104ae0f7bbf5b *R/sMSROC.R
-24bc7c3f5a645905c53152bd3d0b8f61 *build/partial.rdb
+14d179053a0c6b1b9097c5644394d35c *build/partial.rdb
 ca97c24f4e58870992a34f480da1f2b9 *data/diabet.rda
 769ee72575300abc340874d0f7cb14a1 *data/fibrosis.rda
 f96499bf41063930e4b45027aaf0f0bc *data/ktfs.rda
